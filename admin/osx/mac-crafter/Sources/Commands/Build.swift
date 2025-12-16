@@ -49,7 +49,7 @@ struct Build: AsyncParsableCommand {
     var buildType = "RelWithDebInfo"
     
     @Option(name: [.long], help: "The application's branded name.")
-    var appName = "Nextcloud"
+    var appName = "Fylo"
     
     @Option(name: [.long], help: "Sparkle download URL.")
     var sparkleDownloadUrl =

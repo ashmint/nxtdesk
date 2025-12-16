@@ -2003,7 +2003,7 @@ std::pair<QByteArray, PKey> ClientSideEncryption::generateCSR(PKey keyPair,
         {"C", "DE"},
         {"ST", "Baden-Wuerttemberg"},
         {"L", "Stuttgart"},
-        {"O","Nextcloud"},
+        {"O","Fylo"},
         {"CN", cnArray.constData()}
     };
 

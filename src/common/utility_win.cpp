@@ -176,7 +176,7 @@ void Utility::setupFavLink(const QString &folder)
 
 QString Utility::syncFolderDisplayName(const QString &currentDisplayName, const QString &newName)
 {
-    const auto nextcloud = QStringLiteral("Nextcloud");
+    const auto nextcloud = QStringLiteral("Fylo");
     if (!currentDisplayName.startsWith(nextcloud)) {
         qCWarning(lcUtility) << "Nothings needs to be rename for" << currentDisplayName;
         return currentDisplayName;

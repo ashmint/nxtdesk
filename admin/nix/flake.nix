@@ -115,7 +115,7 @@
           };
 
           apps.default = mkApp {
-            name = "nextcloud";
+            name = "fylo";
             drv = packages.default;
           };
 
